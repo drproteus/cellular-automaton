@@ -1,6 +1,6 @@
 Conway's Game of Life in the browser, vanilla JS with no dependencies.
 
-[Demo](https://static.skinet.org/cellular-automata/)
+[Demo](https://drproteus.github.io/cellular-automaton)
 
 ### TODO:
 * Make more flexible and store values in constants
